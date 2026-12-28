@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!--
+  Pocket Current support page.
+  BEFORE PUBLISHING, search this file for "EDIT:" and fill in the support email.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Pocket Current</title>
+<meta name="description" content="Help with Pocket Current: how to play, stars and hints, the Daily harbor, purchases, ads and contacting support.">
+<meta name="theme-color" content="#0a3943">
+<style>
+@font-face { font-family: "Almendra"; src: url("assets/Almendra-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Almendra"; src: url("assets/Almendra-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+:root { --teal: #0f4f5c; --deep: #0a3943; --night: #062530; --cream: #f6ebcf; --brass: #d4af37; --brass-light: #f3dc8e;
+        --ink: #092f41; --paper: #fbf4e2; --muted: #476a63; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--night); color: var(--ink); line-height: 1.55;
+       -webkit-font-smoothing: antialiased; }
+a { color: #1d6b78; }
+.wrap { width: min(820px, 100% - 40px); margin-inline: auto; }
+.top { background: rgba(6, 37, 48, .95); border-bottom: 1px solid rgba(212, 175, 55, .35); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--cream); text-decoration: none; font-weight: 700; font-size: 1.2rem; }
+.brand img { width: 30px; height: 30px; }
+.top nav a { color: var(--cream); text-decoration: none; margin-left: 22px; }
+.banner { background: linear-gradient(180deg, #0b4b59, var(--deep)); color: var(--cream); padding: 44px 0 40px; }
+.banner .wrap { display: flex; gap: 20px; align-items: center; }
+.banner img { width: 84px; height: 84px; flex: none; }
+.banner h1 { margin: 0; font-size: 2.3rem; }
+.banner p { margin: 4px 0 0; font-size: 1.12rem; opacity: .9; }
+main { background: var(--paper); padding: 40px 0 56px; }
+.contact { display: flex; gap: 18px; align-items: center; background: #fff8e6; border: 1.5px solid #d9b45a; border-radius: 18px;
+           padding: 18px 20px; margin-bottom: 34px; }
+.contact img { width: 56px; height: 56px; flex: none; }
+.contact h2 { margin: 0 0 2px; font-size: 1.3rem; }
+.contact p { margin: 0; }
+h1, h2, .brand, summary, .contact h2 { font-family: "Almendra", Georgia, serif; }
+h2.section { font-size: 1.6rem; margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1.5px solid rgba(126, 90, 28, .35); }
+details { background: #fffdf6; border: 1px solid rgba(126, 90, 28, .28); border-radius: 14px; margin: 10px 0; }
+summary { cursor: pointer; padding: 14px 18px; font-weight: 700; font-size: 1.12rem; list-style: none; position: relative; padding-right: 44px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 18px; top: 10px; font-size: 1.5rem; color: #8a5a17; }
+details[open] summary::after { content: "–"; }
+details > div { padding: 0 18px 16px; }
+details p { margin: 0 0 10px; }
+details ul { margin: 0 0 10px; padding-left: 22px; }
+.path { font-weight: 700; color: var(--teal); }
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+td { padding: 6px 8px; border-bottom: 1px solid rgba(126, 90, 28, .2); }
+td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+footer { background: #041c25; color: var(--cream); border-top: 1px solid rgba(212, 175, 55, .3); padding: 30px 0 calc(30px + env(safe-area-inset-bottom)); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+footer a { color: var(--cream); margin-right: 20px; }
+footer p { margin: 0; opacity: .75; }
+.todo { outline: 2px dashed #e0603c; outline-offset: 2px; }
+@media (max-width: 600px) { .top nav a:first-child { display: none; } .banner h1 { font-size: 1.9rem; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/star.webp" alt="">Pocket Current</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</header>
+
+<div class="banner">
+  <div class="wrap">
+    <img src="assets/brass-info.webp" alt="">
+    <div><h1>Support</h1><p>Answers to common questions, and how to reach us.</p></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="contact">
+      <img src="assets/brass-share.webp" alt="">
+      <div>
+        <h2>Contact support</h2>
+        <!-- EDIT: support email (twice on this line) -->
+        <p>Email <a class="todo" href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a>. The quickest way is in the game: <span class="path">Settings › About › Send feedback</span>, which fills in your app version and device for you. Please include the harbor number if your question is about a puzzle.</p>
+      </div>
+    </div>
+
+    <h2 class="section">Playing</h2>
+    <details open><summary>How do I play?</summary><div>
+      <p>Swipe anywhere on the water. Every free boat sails in that direction until it reaches the shore, a rock or another boat. Bring each boat into the pier with its own symbol and color.</p>
+      <p>Tap a boat to anchor it so it stays put while the others move. Tap it again to release it. New features (currents, eddies, gates and more) are explained in a short pop-up the first time you meet them, and <span class="path">Info (i)</span> on the play screen shows the rules again at any time.</p>
+    </div></details>
+    <details><summary>I'm stuck. What can I do?</summary><div>
+      <ul>
+        <li><b>Undo</b> takes back your last swipe and <b>Restart</b> starts the harbor again. Both are always free, even after a wreck.</li>
+        <li><b>Hint</b> shows the next good move. A hint costs 1 star. If you have no stars, the Hint button offers a short optional video for stars instead (when videos are available).</li>
+        <li>If the game sees there is no route left from your position, it tells you, and Undo or Restart gets you going again.</li>
+      </ul>
+    </div></details>
+    <details><summary>What do "par" and the Daily rating mean?</summary><div>
+      <p>Every harbor has been solved by computer, and par is the fewest swipes needed. You can clear a harbor in any number of swipes. In the Daily harbor, clearing it in fewer swipes gives a better star rating.</p>
+    </div></details>
+    <details><summary>When does the Daily harbor change?</summary><div>
+      <p>A new Daily harbor arrives every day at midnight UTC, the same harbor for every player. Past Dailies can be opened from the calendar on the Daily screen.</p>
+    </div></details>
+
+    <h2 class="section">Stars and boats</h2>
+    <details><summary>How do I earn stars?</summary><div>
+      <p>Stars are rare on purpose, so a new boat feels earned. Ordinary clears don't pay stars. You earn them here:</p>
+      <table>
+        <tr><td>Dock a boat after sailing across a star pickup</td><td>+2 ★</td></tr>
+        <tr><td>Finish a chapter of the Journey</td><td>+5 ★</td></tr>
+        <tr><td>Clear the Daily harbor (+1 more for a 3★ rating)</td><td>+2 ★</td></tr>
+        <tr><td>Share your cleared Daily (once per Daily)</td><td>+3 ★</td></tr>
+        <tr><td>Watch an optional video (a few per day)</td><td>+3 ★</td></tr>
+      </table>
+      <p>The amounts above are the current ones and may change in an update.</p>
+    </div></details>
+    <details><summary>What are boats for?</summary><div>
+      <p>Boats from the Fleet change how your boats look. They never change how a puzzle plays. Open <span class="path">Fleet</span> on the Home screen, page through the boats and buy one with stars. A bought boat can be equipped at any time.</p>
+    </div></details>
+
+    <h2 class="section">Purchases and ads</h2>
+    <details><summary>How do I restore my purchases?</summary><div>
+      <p>Open <span class="path">Settings › Restore Purchases</span> on the same Apple Account you bought with. This restores <b>Remove Forced Ads</b>. Star packs are spent in the game and can't be restored on another device.</p>
+    </div></details>
+    <details><summary>What does Remove Forced Ads do?</summary><div>
+      <p>It turns off the ads that appear between harbors and the banners on menu and results screens. Optional videos that you choose to watch for stars stay available.</p>
+    </div></details>
+    <details><summary>How do I ask for a refund?</summary><div>
+      <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </div></details>
+    <details><summary>How do I change my ad and tracking choices?</summary><div>
+      <p>Open <span class="path">Settings › About</span>. <b>Ad choices</b> appears where your region requires it and lets you change your ad consent. <b>Ad tracking</b> shows your choice and opens iOS Settings, where you can change it at any time.</p>
+    </div></details>
+
+    <h2 class="section">Settings and progress</h2>
+    <details><summary>There's no sound or music.</summary><div>
+      <p>Check <span class="path">Settings › Sound</span> in the game, and the volume. Pocket Current follows your iPhone's Ring/Silent switch, so music and sound effects are silent while the phone is set to silent.</p>
+    </div></details>
+    <details><summary>Where is my progress saved?</summary><div>
+      <p>On your iPhone. There's no account or sign-in, and the game works offline. Deleting the app removes your progress.</p>
+    </div></details>
+    <details><summary>How do I start over?</summary><div>
+      <p><span class="path">Settings › Reset progress</span> clears your harbors, stars and boats. Remove Forced Ads stays. This can't be undone.</p>
+    </div></details>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a></nav>
+    <p>© 2026 Amit Rubel</p>
+  </div>
+</footer>
+</body>
+</html>
